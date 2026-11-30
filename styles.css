@@ -597,3 +597,4 @@ body{font-size:16px}
 .aesi-discount b{display:block;font-family:var(--font-head);font-size:1.08rem;color:#12663a;margin-bottom:2px}
 .aesi-discount span{font-size:.93rem;color:var(--text)}
 @media (max-width:600px){.aesi-discount{align-items:flex-start}}
+.committee-row.chairs-row{grid-template-columns:1fr}
