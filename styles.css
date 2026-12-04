@@ -682,3 +682,7 @@ body{font-size:16px}
 @media (max-width:600px){.jr-facts > div{grid-template-columns:1fr;gap:2px}.jr-card{padding:20px}}
 .jr-badge.esci{background:var(--blue-50);color:var(--navy-700)}
 .pub-badges{display:flex;gap:6px;flex-wrap:wrap}
+.jr-badge.q3{background:#fff6d9;color:#8a5a00}
+.jr-q{font-style:normal;font-weight:800;font-size:.72rem;margin-left:4px;padding:1px 6px;border-radius:99px;color:#fff}
+.jr-q.q3{background:#c98a00}
+.jr-q.q4{background:#8a94a6}
