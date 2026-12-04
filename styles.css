@@ -680,3 +680,5 @@ body{font-size:16px}
 .pub-mini span:last-child{font-size:.88rem;color:var(--muted)}
 @media (max-width:960px){.jr-grid,.pub-teaser{grid-template-columns:1fr}}
 @media (max-width:600px){.jr-facts > div{grid-template-columns:1fr;gap:2px}.jr-card{padding:20px}}
+.jr-badge.esci{background:var(--blue-50);color:var(--navy-700)}
+.pub-badges{display:flex;gap:6px;flex-wrap:wrap}
