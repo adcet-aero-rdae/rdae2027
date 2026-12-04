@@ -686,3 +686,9 @@ body{font-size:16px}
 .jr-q{font-style:normal;font-weight:800;font-size:.72rem;margin-left:4px;padding:1px 6px;border-radius:99px;color:#fff}
 .jr-q.q3{background:#c98a00}
 .jr-q.q4{background:#8a94a6}
+/* Highlight: pulsing dot on Publication tab (header only) */
+.main-nav a.nav-hot{padding-right:20px}
+.nav-dot{position:absolute;top:8px;right:7px;width:8px;height:8px;border-radius:50%;background:#ffb020;box-shadow:0 0 0 0 rgba(255,176,32,.7);animation:navPulse 1.8s ease-out infinite}
+@keyframes navPulse{0%{box-shadow:0 0 0 0 rgba(255,176,32,.7)}70%{box-shadow:0 0 0 8px rgba(255,176,32,0)}100%{box-shadow:0 0 0 0 rgba(255,176,32,0)}}
+@media (prefers-reduced-motion:reduce){.nav-dot{animation:none}}
+@media (max-width:960px){.main-nav a.nav-hot{padding-right:12px}.nav-dot{position:relative;display:inline-block;top:-1px;right:auto;margin-left:10px;vertical-align:middle}}
