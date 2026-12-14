@@ -692,3 +692,15 @@ body{font-size:16px}
 @keyframes navPulse{0%{box-shadow:0 0 0 0 rgba(255,176,32,.7)}70%{box-shadow:0 0 0 8px rgba(255,176,32,0)}100%{box-shadow:0 0 0 0 rgba(255,176,32,0)}}
 @media (prefers-reduced-motion:reduce){.nav-dot{animation:none}}
 @media (max-width:960px){.main-nav a.nav-hot{padding-right:12px}.nav-dot{position:relative;display:inline-block;top:-1px;right:auto;margin-left:10px;vertical-align:middle}}
+/* Universidad de Tarapacá (International Co-Organiser) logo */
+.topbar-logos .brand-uta{display:block;margin:0}
+.topbar-logos .brand-uta img{height:58px;width:auto;display:block;border-radius:6px}
+@media (max-width:960px){.topbar-logos .brand-uta img{height:42px}}
+@media (max-width:600px){.topbar-logos .brand-uta{display:none}}
+.assoc + .assoc{margin-top:-8px}
+.adv-intl{margin-bottom:22px}
+.old-date{text-decoration:line-through;text-decoration-thickness:2px;opacity:.6;font-weight:600;margin-right:4px}
+.assoc img[src*="uta-logo"]{width:64px}
+.date-item .date-ext{display:block;font-size:.8rem;font-weight:700;color:var(--red);margin:1px 0 2px}.date-ext s{color:var(--muted);font-weight:600;text-decoration-thickness:2px}
+.stat s{text-decoration-thickness:2px}
+.footer-logos span:has(img[src*="uta-logo"]){width:90px;padding:3px}
