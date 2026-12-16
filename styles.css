@@ -694,7 +694,7 @@ body{font-size:16px}
 @media (max-width:960px){.main-nav a.nav-hot{padding-right:12px}.nav-dot{position:relative;display:inline-block;top:-1px;right:auto;margin-left:10px;vertical-align:middle}}
 /* Universidad de Tarapacá (International Co-Organiser) logo */
 .topbar-logos .brand-uta{display:block;margin:0}
-.topbar-logos .brand-uta img{height:58px;width:auto;display:block;border-radius:6px}
+.topbar-logos .brand-uta img{height:68px;width:auto;display:block;border-radius:6px}
 @media (max-width:960px){.topbar-logos .brand-uta img{height:42px}}
 @media (max-width:600px){.topbar-logos .brand-uta{display:none}}
 .assoc + .assoc{margin-top:-8px}
