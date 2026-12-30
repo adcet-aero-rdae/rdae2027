@@ -100,3 +100,10 @@ document.querySelectorAll('.cap-copy').forEach(btn => {
     setTimeout(() => { label.textContent = 'Copy'; }, 2000);
   });
 });
+
+// Keep each WhatsApp share link in step with its caption text
+document.querySelectorAll('.cap-card').forEach(card => {
+  const pre = card.querySelector('.cap-text');
+  const wa = card.querySelector('.btn-whatsapp');
+  if (pre && wa) wa.href = 'https://wa.me/?text=' + encodeURIComponent(pre.textContent);
+});
